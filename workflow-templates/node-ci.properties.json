@@ -1,0 +1,6 @@
+{
+  "name": "Pireen Labs — Node / Web / Mobile CI",
+  "description": "Reusable CI workflow for Node.js, TypeScript, Next.js, and React Native projects.",
+  "iconName": "octicon terminal",
+  "categories": ["JavaScript", "TypeScript"]
+}

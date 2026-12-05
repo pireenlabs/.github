@@ -2,35 +2,36 @@
 
 # Pireen Labs
 
-**Independent product & engineering studio building mobile apps, web platforms, and applied machine learning.**
+**Product & engineering studio building mobile apps, web platforms, and applied machine learning.**
 
-`Mobile` &nbsp;·&nbsp; `Web` &nbsp;·&nbsp; `Machine Learning` &nbsp;·&nbsp; `Open Source`
+`Mobile Apps` &nbsp;·&nbsp; `Web Platforms` &nbsp;·&nbsp; `Applied ML` &nbsp;·&nbsp; `Open Source`
 
 </div>
 
 ---
 
-## About
+## Who We Are
 
-**Pireen Labs** turns ideas into fast, reliable software. We work across mobile, web, and machine learning—combining practical engineering, clean design, and real-world deployment without unnecessary complexity.
+**Pireen Labs** is a software studio focused on shipping fast, dependable products. We design and engineer across the full stack—from consumer mobile apps and modern web interfaces to production machine learning systems.
 
 ## What We Build
 
-| Focus Area | What It Covers |
+| Domain | Focus |
 | :--- | :--- |
-| **Mobile Apps** | Cross-platform and native mobile experiences built for speed, offline resilience, and everyday usability. |
-| **Websites & Web Apps** | Responsive web products, developer tools, and public-facing sites engineered on modern web standards. |
-| **Machine Learning & AI** | Applied ML models, inference pipelines, and intelligent automation designed for production use. |
-| **Open-Source Tooling** | Reusable libraries, starter templates, and utilities shared back with the developer community. |
+| **Mobile** | Native and cross-platform apps built for responsiveness, offline reliability, and clean UX. |
+| **Web** | Modern web applications, developer tools, and high-craft public sites. |
+| **Machine Learning** | Applied ML models, inference pipelines, and practical AI integrations built for production. |
+| **Open Source** | Reusable starter kits, libraries, and developer utilities shared with the community. |
 
-## Engineering Principles
+## How We Engineer
 
-- **Ship and iterate** — Start focused, validate with real users, and refine continuously.
-- **Clarity over complexity** — Favor maintainable architectures, readable code, and clear documentation.
-- **Built for production** — Treat reliability, performance, and security as defaults from day one.
+- **Production-first** — Every project starts with automated CI, clean repository standards, and clear documentation.
+- **Simple by design** — Prefer maintainable architectures and readable code over unnecessary complexity.
+- **Iterative delivery** — Ship focused increments, measure real-world behavior, and refine continuously.
 
-## Collaborate
+## Explore & Collaborate
 
-- Browse our public repositories at [**github.com/Pireen-Labs**](https://github.com/Pireen-Labs)
-- Read our [Contributing Guidelines](https://github.com/Pireen-Labs/.github/blob/main/CONTRIBUTING.md) before opening a pull request
-- Report vulnerabilities privately via our [Security Policy](https://github.com/Pireen-Labs/.github/blob/main/SECURITY.md)
+- **Repositories:** Browse our projects at [**github.com/Pireen-Labs**](https://github.com/Pireen-Labs)
+- **Contributing:** See our [Contributing Guide](https://github.com/Pireen-Labs/.github/blob/main/CONTRIBUTING.md)
+- **Support:** Need help? Check our [Support Guide](https://github.com/Pireen-Labs/.github/blob/main/SUPPORT.md)
+- **Security:** Report vulnerabilities privately via our [Security Policy](https://github.com/Pireen-Labs/.github/blob/main/SECURITY.md)

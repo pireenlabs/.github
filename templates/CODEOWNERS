@@ -1,0 +1,3 @@
+# Copy to .github/CODEOWNERS in any repository to assign default reviewers.
+# Replace @damndeepesh with your team handle (e.g. @Pireen-Labs/core) as the team grows.
+* @damndeepesh

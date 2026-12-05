@@ -1,0 +1,6 @@
+{
+  "name": "Pireen Labs — Python / ML CI",
+  "description": "Reusable CI workflow for Python services, ML pipelines, and tooling.",
+  "iconName": "octicon cpu",
+  "categories": ["Python"]
+}
