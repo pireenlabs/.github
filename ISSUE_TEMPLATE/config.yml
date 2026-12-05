@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Security Vulnerability
-    url: https://github.com/Pireen-Labs/.github/blob/main/SECURITY.md
+    url: https://github.com/pireenlabs/.github/blob/main/SECURITY.md
     about: Please report security issues privately rather than opening a public issue.
   - name: Pireen Labs Profile & Guidelines
-    url: https://github.com/Pireen-Labs
+    url: https://github.com/pireenlabs
     about: View our organization profile, repositories, and contribution guidelines.

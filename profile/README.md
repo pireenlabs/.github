@@ -31,7 +31,7 @@
 
 ## Explore & Collaborate
 
-- **Repositories:** Browse our projects at [**github.com/Pireen-Labs**](https://github.com/Pireen-Labs)
-- **Contributing:** See our [Contributing Guide](https://github.com/Pireen-Labs/.github/blob/main/CONTRIBUTING.md)
-- **Support:** Need help? Check our [Support Guide](https://github.com/Pireen-Labs/.github/blob/main/SUPPORT.md)
-- **Security:** Report vulnerabilities privately via our [Security Policy](https://github.com/Pireen-Labs/.github/blob/main/SECURITY.md)
+- **Repositories:** Browse our projects at [**github.com/pireenlabs**](https://github.com/pireenlabs)
+- **Contributing:** See our [Contributing Guide](https://github.com/pireenlabs/.github/blob/main/CONTRIBUTING.md)
+- **Support:** Need help? Check our [Support Guide](https://github.com/pireenlabs/.github/blob/main/SUPPORT.md)
+- **Security:** Report vulnerabilities privately via our [Security Policy](https://github.com/pireenlabs/.github/blob/main/SECURITY.md)

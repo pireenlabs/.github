@@ -1,12 +1,12 @@
 # Pireen Labs — Organization Defaults & Engineering Standards
 
-This repository is the central configuration hub for **Pireen Labs** (`@Pireen-Labs`). GitHub automatically inherits community health files, templates, and starter workflows from this repository across all repositories in the organization.
+This repository is the central configuration hub for **Pireen Labs** (`@pireenlabs`). GitHub automatically inherits community health files, templates, and starter workflows from this repository across all repositories in the organization.
 
 ## Structure
 
 | Path | Purpose |
 | :--- | :--- |
-| [`profile/README.md`](profile/README.md) | Public organization profile rendered at [github.com/Pireen-Labs](https://github.com/Pireen-Labs) |
+| [`profile/README.md`](profile/README.md) | Public organization profile rendered at [github.com/pireenlabs](https://github.com/pireenlabs) |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Default contribution workflow and PR standards |
 | [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Community behavior standards |
 | [`SECURITY.md`](SECURITY.md) | Private vulnerability disclosure policy |
@@ -27,7 +27,7 @@ name: CI
 on: [push, pull_request]
 jobs:
   ci:
-    uses: Pireen-Labs/.github/.github/workflows/reusable-node-ci.yml@main
+    uses: pireenlabs/.github/.github/workflows/reusable-node-ci.yml@main
 ```
 
 **Python / ML:**
@@ -36,7 +36,7 @@ name: CI
 on: [push, pull_request]
 jobs:
   ci:
-    uses: Pireen-Labs/.github/.github/workflows/reusable-python-ci.yml@main
+    uses: pireenlabs/.github/.github/workflows/reusable-python-ci.yml@main
 ```
 
 ## Recommended Policies for Every New Repo

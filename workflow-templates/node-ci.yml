@@ -12,4 +12,4 @@ concurrency:
 
 jobs:
   ci:
-    uses: Pireen-Labs/.github/.github/workflows/reusable-node-ci.yml@main
+    uses: pireenlabs/.github/.github/workflows/reusable-node-ci.yml@main
