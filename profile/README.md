@@ -2,7 +2,7 @@
 
 # Pireen Labs
 
-**Product & engineering studio building mobile apps, web platforms, and applied machine learning.**
+**Independent software studio building mobile apps, modern web products, production ML, and open-source tools.**
 
 `Mobile Apps` &nbsp;·&nbsp; `Web Platforms` &nbsp;·&nbsp; `Applied ML` &nbsp;·&nbsp; `Open Source`
 
